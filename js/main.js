@@ -1,3 +1,7 @@
-document.querySelector('.nav-toggle')?.addEventListener('click', () => {
-  document.querySelector('.site-header nav')?.classList.toggle('open');
+document.addEventListener('DOMContentLoaded', () => {
+  const btn = document.querySelector('.nav-toggle');
+  const nav = document.querySelector('nav');
+  if (btn && nav) {
+    btn.addEventListener('click', () => nav.classList.toggle('open'));
+  }
 });
