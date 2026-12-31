@@ -2,77 +2,86 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Jolly Trails — Backpacking, Hiking & Outdoor Knowledge</title>
-  <meta name="description" content="Jolly Trails is dedicated to backpacking, hiking and having safe fun in the outdoors. Hikes, gear reviews, and practical knowledge.">
-  <link rel="icon" href="images/favicon.jpg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jolly Trails – Hiking, Gear & Outdoor Knowledge</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="site-header">
-    <div class="header-inner">
-      <a href="index.html" class="logo"><img src="images/logo.png" alt="Jolly Trails"><span class="wordmark">Jolly Trails</span></a>
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="images/footlogo.png" alt="Jolly Trails" class="logo-img">
+        <span class="logo-text">Jolly Trails</span>
+      </a>
       <button class="nav-toggle" aria-label="Menu">☰</button>
-      <nav>
-        <ul>
-          <li><a href="index.html" class="active">Home</a></li>
-          <li><a href="hikes/index.html">Hikes</a></li>
-          <li><a href="gear/index.html">Gear</a></li>
-          <li><a href="knowledge/index.html">Knowledge</a></li>
-        </ul>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="hikes/index.html">Hikes</a>
+        <a href="gear/index.html">Gear</a>
+        <a href="knowledge/index.html">Knowledge</a>
       </nav>
     </div>
   </header>
-  <main>
-    <section class="hero">
-      <img class="hero-bg" src="images/hero-wide.jpg" alt="">
-      <div class="hero-content">
-        <h1><img src="images/foot-icon.jpg" alt=""> Jolly Trails</h1>
-        <p>Dedicated to backpacking, hiking and having safe fun in the outdoors.</p>
-      </div>
-    </section>
 
-    <h2 class="section-title">Explore</h2>
-    <div class="category-list">
-      <a href="hikes/index.html"><strong>Hikes</strong> — 33 posts: TRT through-hike, Rainier, Asia, UK, and more.</a>
-      <a href="gear/index.html"><strong>Gear</strong> — 20 posts: tents, hammocks, stoves, filters, packs, and reviews.</a>
-      <a href="knowledge/index.html"><strong>Knowledge</strong> — 24 posts: knots, navigation, safety, and trail skills.</a>
+  <section class="hero">
+    <div class="container">
+      <h1>Explore the Trails</h1>
+      <p>Hiking reports, ultralight gear reviews, knots, and outdoor skills from the trail.</p>
     </div>
+  </section>
 
-    <h2 class="section-title">Recent posts</h2>
+  <main class="container">
+    <h2 class="section-title">Recent Posts</h2>
     <div class="post-grid">
-      <article class="card">
-        <h3><a href="posts/jetboil-flash-stove.html">Jetboil Flash Stove</a></h3>
-        <p class="meta">Gear · Nov 26, 2019</p>
-        <p>JetBoil The Jetboil Flash stove is my mainstay cook-set.</p>
+      <article class="post-card">
+        <a href="posts/evenk-siberian-hitch.html">
+          <div class="card-img" style="background-image:url('images/knowledge/evenk-siberian-hitch/featured.jpg')"></div>
+          <h3>Evenk (Siberian) Hitch</h3>
+          <p class="meta">Knowledge · Knots</p>
+        </a>
       </article>
-      <article class="card">
-        <h3><a href="posts/esbit-ultralight-stove-review.html">Esbit Ultralight Stove Review</a></h3>
-        <p class="meta">Gear · Nov 12, 2019</p>
-        <p>The Esbit Ultralight stove is a tiny solid-fuel option for ultralight trips.</p>
+      <article class="post-card">
+        <a href="posts/msr-freelite-1.html">
+          <div class="card-img" style="background-image:url('images/gear/msr-freelite-1/featured.jpg')"></div>
+          <h3>MSR FreeLite 1 Review</h3>
+          <p class="meta">Gear · Tents</p>
+        </a>
       </article>
-      <article class="card">
-        <h3><a href="posts/hummingbird-hammock-review.html">Hummingbird Hammock Review</a></h3>
-        <p class="meta">Gear · Nov 12, 2019</p>
-        <p>Hummingbird Hammock Ultralight Single Plus — ultralight and strong.</p>
+      <article class="post-card">
+        <a href="posts/great-wall-china.html">
+          <div class="card-img" style="background-image:url('images/hikes/great-wall/featured.jpg')"></div>
+          <h3>Great Wall of China</h3>
+          <p class="meta">Hikes · China</p>
+        </a>
       </article>
-      <article class="card">
-        <h3><a href="posts/msr-freelite-1.html">MSR Freelite 1</a></h3>
-        <p class="meta">Gear · Oct 07, 2018</p>
-        <p>Ultralight 1-person tent at about 1 lb 10 oz.</p>
+      <article class="post-card">
+        <a href="posts/truckers-hitch.html">
+          <div class="card-img" style="background-image:url('images/knowledge/truckers-hitch/featured.jpg')"></div>
+          <h3>Trucker’s Hitch</h3>
+          <p class="meta">Knowledge · Knots</p>
+        </a>
+      </article>
+      <article class="post-card">
+        <a href="posts/jetboil-flash-stove.html">
+          <div class="card-img" style="background-image:url('images/gear/jetboil-flash/featured.jpg')"></div>
+          <h3>Jetboil Flash Stove</h3>
+          <p class="meta">Gear · Stoves</p>
+        </a>
+      </article>
+      <article class="post-card">
+        <a href="posts/bc-canada.html">
+          <div class="card-img" style="background-image:url('images/hikes/bc-canada/featured.jpg')"></div>
+          <h3>BC Canada Trails</h3>
+          <p class="meta">Hikes · Canada</p>
+        </a>
       </article>
     </div>
   </main>
+
   <footer class="site-footer">
-    <img class="footer-logo" src="images/logo-wide.png" alt="Jolly Trails">
-    <div class="footer-nav">
-      <a href="index.html">Home</a>
-      <a href="hikes/index.html">Hikes</a>
-      <a href="gear/index.html">Gear</a>
-      <a href="knowledge/index.html">Knowledge</a>
-      <a href="privacy.html">Privacy</a>
+    <div class="container">
+      <p>&copy; Jolly Trails. <a href="privacy.html">Privacy</a></p>
     </div>
-    <p>Static site from jollytrails.com · Content © Richard Maiden / Jolly Trails</p>
   </footer>
   <script src="js/main.js"></script>
 </body>
