@@ -25,7 +25,27 @@ a { color: var(--green); text-decoration: none; }
 a:hover { color: var(--orange); }
 .container { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
 
-/* Header */
+/* Top banner + centered logo */
+.site-banner {
+  background-image: url('../images/Admin/banners/how-great 1400x200.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 180px;
+  position: relative;
+}
+.site-banner .banner-logo {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  height: 90px;
+  width: auto;
+  background: rgba(255,255,255,0.85);
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+/* Header (nav) */
 .site-header {
   background: var(--green-dark);
   color: #fff;
@@ -62,11 +82,11 @@ a:hover { color: var(--orange); }
   cursor: pointer;
 }
 
-/* Hero */
+/* Hero (legacy) */
 .hero {
   background: linear-gradient(135deg, var(--green-dark), var(--green));
   color: #fff;
-  padding: 3rem 0;
+  padding: 2rem 0;
   text-align: center;
 }
 .hero h1 { font-size: 2.25rem; margin-bottom: .5rem; }
@@ -125,7 +145,7 @@ a:hover { color: var(--orange); }
 .post-content ul, .post-content ol { margin: 0 0 1rem 1.5rem; }
 .post-content img { max-width: 100%; height: auto; border-radius: 6px; }
 
-/* Step gallery (knots / how-to) */
+/* Step gallery */
 .step-gallery {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
@@ -196,4 +216,6 @@ a:hover { color: var(--orange); }
   .main-nav.open { display: flex; }
   .hero h1 { font-size: 1.75rem; }
   .post-grid { grid-template-columns: 1fr; }
+  .site-banner { height: 120px; }
+  .site-banner .banner-logo { height: 60px; }
 }
