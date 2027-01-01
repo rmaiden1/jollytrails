@@ -1,91 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1" name="viewport"/>
-  <title>
-   Navigation by Sun — Jolly Trails
-  </title>
-  <link href="../images/favicon.jpg" rel="icon"/>
-  <link href="../../css/style.css" rel="stylesheet"/>
- </head>
- <body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Navigation by the Sun — Jolly Trails</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <div class="site-banner">
+    <img src="../../images/Admin/footlogo 595x298.jpg" alt="Jolly Trails" class="banner-logo">
+  </div>
   <header class="site-header">
-   <div class="header-inner">
-    <a class="logo" href="../../index.html">
-     <img alt="Jolly Trails" src="../../images/logo.png"/>
-     <span class="wordmark">
-      Jolly Trails
-     </span>
-    </a>
-    <button aria-label="Menu" class="nav-toggle">
-     ☰
-    </button>
-    <nav>
-     <ul>
-      <li>
-       <a href="../../index.html">
-        Home
-       </a>
-      </li>
-      <li>
-       <a href="../../hikes/index.html">
-        Hikes
-       </a>
-      </li>
-      <li>
-       <a href="../../gear/index.html">
-        Gear
-       </a>
-      </li>
-      <li>
-       <a href="../../knowledge/index.html">
-        Knowledge
-       </a>
-      </li>
-     </ul>
-    </nav>
-   </div>
+    <div class="container header-inner">
+      <a href="../../index.html" class="logo">
+        <img src="../../images/Admin/footl-only 300x300.jpg" alt="Jolly Trails" class="logo-img">
+        <span class="logo-text">Jolly Trails</span>
+      </a>
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+      <nav class="main-nav">
+        <a href="../../index.html">Home</a>
+        <a href="../../hikes/index.html">Hikes</a>
+        <a href="../../gear/index.html">Gear</a>
+        <a href="../../knowledge/index.html">Knowledge</a>
+        <a href="../../knots/index.html">Knots</a>
+        <a href="../../posts/TRT/tahoe-rim-trail-trt.html">TRT</a>
+      </nav>
+    </div>
   </header>
-  <main>
-   <a class="back-link" href="../../knowledge/index.html">
-    ← Knowledge
-   </a>
-   <header class="article-header">
-    <h1>
-     Navigation by the Sun
-    </h1>
-   </header>
-   <article class="article-body">
-    <p>
-     Using the sun for approximate direction on the trail.
-    </p>
-   </article>
+  <main class="container">
+    <article>
+      <header class="post-header">
+        <h1>Navigation by the Sun</h1>
+        <p class="post-meta">Knowledge · Navigation</p>
+      </header>
+      <div class="post-content">
+        <p>The sun can be used to navigate – get a rough feeling of North. It’s approximate but potentially life saving.</p>
+        <p>Assumptions which affect accuracy.</p>
+        <ul>
+          <li>Sunrise is West, at 6am, Sunset is East at 6pm – a 12 hour movement. Far away from the equator (close to the arctic circle), this 12 hour figure can become significantly incorrect.</li>
+          <li>In spring, many nations shift their clocks forwards an hour.</li>
+          <li>Midday is assumed to be the solar maximum its highest point – North</li>
+        </ul>
+        <p>With this true, a watch can be used to navigate. 6am to 6 pm is a complete rotation of your watch (360degs), but for the sun, it travels from West to East – half a rotation (180degs). We need to halve things.</p>
+        <p>Here’s how it works. Point the hour hand to sun, South is halfway between the hour hand and midday on your watch. Simple. Examples:</p>
+        <ul>
+          <li>Imagine it’s 9am and you want to know which way is North. Rotate your watch so that your hour hand points to the sun. South is half-way between your hour hand and the 12 position.</li>
+          <li>Imagine its sunrise and 6am. At sunset (as below), the sun is West. No watch required – but the technique still works…</li>
+        </ul>
+      </div>
+    </article>
   </main>
   <footer class="site-footer">
-   <img alt="Jolly Trails" class="footer-logo" src="../../images/logo-wide.png"/>
-   <div class="footer-nav">
-    <a href="../../index.html">
-     Home
-    </a>
-    <a href="../../hikes/index.html">
-     Hikes
-    </a>
-    <a href="../../gear/index.html">
-     Gear
-    </a>
-    <a href="../../knowledge/index.html">
-     Knowledge
-    </a>
-    <a href="../../privacy.html">
-     Privacy
-    </a>
-   </div>
-   <p>
-    Static site from jollytrails.com · Content © Richard Maiden / Jolly Trails
-   </p>
+    <div class="container">
+      <p>&copy; Jolly Trails. <a href="../../privacy.html">Privacy</a></p>
+    </div>
   </footer>
-  <script src="../../js/main.js">
-  </script>
- </body>
+  <script src="../../js/main.js"></script>
+</body>
 </html>
