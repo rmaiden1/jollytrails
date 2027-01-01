@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mlt LC_NUMERIC="C" version="6.3.0" root="/Users/rmaiden/Library/Containers/com.macvideostudio.moviemator-free/Data" title="MovieMator version 2.1.0" producer="main bin">
+  <profile description="HD 720p 24 fps" width="1280" height="720" progressive="1" sample_aspect_num="1" sample_aspect_den="1" display_aspect_num="16" display_aspect_den="9" frame_rate_num="24" frame_rate_den="1" colorspace="709"/>
+  <producer id="producer0" title="Anonymous Submission" in="00:00:00.000" out="00:00:30.917">
+    <property name="length">00:00:30.958</property>
+    <property name="eof">pause</property>
+    <property name="resource">/Users/rmaiden/Library/Mobile Documents/com~apple~CloudDocs/JollyTrails/Hikes/CA Trails/TRT2017/videos/IMG_1743.MOV</property>
+    <property name="audio_index">1</property>
+    <property name="video_index">0</property>
+    <property name="mute_on_pause">0</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="seekable">1</property>
+    <property name="aspect_ratio">1</property>
+    <property name="moviemator:hash">d9f7ed9d11ba326f92751c1bd4fd25bc</property>
+    <property name="global_feed">1</property>
+    <property name="xml">was here</property>
+  </producer>
+  <producer id="producer1" title="Anonymous Submission" in="00:00:00.000" out="00:00:26.958">
+    <property name="length">00:00:27.000</property>
+    <property name="eof">pause</property>
+    <property name="resource">///Users/rmaiden/Library/Mobile Documents/com~apple~CloudDocs/JollyTrails/Hikes/CA Trails/TRT2017/videos/IMG_1744.MOV</property>
+    <property name="audio_index">1</property>
+    <property name="video_index">0</property>
+    <property name="mute_on_pause">0</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="seekable">1</property>
+    <property name="aspect_ratio">1</property>
+    <property name="moviemator:hash">9438547282c8319c4e309273c7093765</property>
+    <property name="global_feed">1</property>
+    <property name="xml">was here</property>
+  </producer>
+  <playlist id="main bin">
+    <property name="xml_retain">1</property>
+    <entry producer="producer0" in="00:00:00.000" out="00:00:30.917"/>
+    <entry producer="producer1" in="00:00:00.000" out="00:00:26.958"/>
+  </playlist>
+  <producer id="black" in="00:00:00.000" out="00:00:21.500">
+    <property name="length">00:00:21.542</property>
+    <property name="eof">pause</property>
+    <property name="resource">black</property>
+    <property name="aspect_ratio">1</property>
+    <property name="mlt_service">color</property>
+    <property name="set.test_audio">0</property>
+  </producer>
+  <playlist id="background">
+    <entry producer="black" in="00:00:00.000" out="00:00:21.500"/>
+  </playlist>
+  <producer id="producer2" title="Anonymous Submission" in="00:00:00.000" out="00:00:30.917">
+    <property name="length">00:00:30.958</property>
+    <property name="eof">pause</property>
+    <property name="resource">/Users/rmaiden/Library/Mobile Documents/com~apple~CloudDocs/JollyTrails/Hikes/CA Trails/TRT2017/videos/IMG_1743.MOV</property>
+    <property name="audio_index">1</property>
+    <property name="video_index">0</property>
+    <property name="mute_on_pause">0</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="seekable">1</property>
+    <property name="aspect_ratio">1</property>
+    <property name="moviemator:hash">d9f7ed9d11ba326f92751c1bd4fd25bc</property>
+    <property name="global_feed">1</property>
+    <property name="xml">was here</property>
+    <property name="ignore_points">0</property>
+  </producer>
+  <producer id="producer3" title="Anonymous Submission" in="00:00:00.000" out="00:00:26.958">
+    <property name="length">00:00:27.000</property>
+    <property name="eof">pause</property>
+    <property name="resource">///Users/rmaiden/Library/Mobile Documents/com~apple~CloudDocs/JollyTrails/Hikes/CA Trails/TRT2017/videos/IMG_1744.MOV</property>
+    <property name="audio_index">1</property>
+    <property name="video_index">0</property>
+    <property name="mute_on_pause">0</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="seekable">1</property>
+    <property name="aspect_ratio">1</property>
+    <property name="moviemator:hash">9438547282c8319c4e309273c7093765</property>
+    <property name="global_feed">1</property>
+    <property name="xml">was here</property>
+  </producer>
+  <playlist id="playlist0">
+    <property name="moviemator:video">1</property>
+    <property name="moviemator:name">V1</property>
+    <property name="moviemator:lock">0</property>
+    <entry producer="producer2" in="00:00:06.875" out="00:00:21.500"/>
+    <entry producer="producer3" in="00:00:00.000" out="00:00:06.833"/>
+  </playlist>
+  <playlist id="playlist1">
+    <property name="moviemator:audio">1</property>
+    <property name="moviemator:name">A1</property>
+    <blank length="00:00:00.042"/>
+  </playlist>
+  <playlist id="playlist2">
+    <property name="moviemator:video">1</property>
+    <property name="moviemator:name">V2</property>
+    <property name="moviemator:lock">0</property>
+    <blank length="00:00:00.042"/>
+  </playlist>
+  <playlist id="playlist3">
+    <property name="moviemator:audio">1</property>
+    <property name="moviemator:name">A2</property>
+    <blank length="00:00:00.042"/>
+  </playlist>
+  <tractor id="tractor0" title="MovieMator version 2.1.0" global_feed="1" in="00:00:00.000" out="00:00:21.500">
+    <property name="moviemator">1</property>
+    <track producer="background"/>
+    <track producer="playlist0"/>
+    <track producer="playlist1" hide="video"/>
+    <track producer="playlist2"/>
+    <track producer="playlist3" hide="video"/>
+    <transition id="transition0">
+      <property name="a_track">0</property>
+      <property name="b_track">1</property>
+      <property name="mlt_service">mix</property>
+      <property name="always_active">1</property>
+      <property name="combine">1</property>
+    </transition>
+    <transition id="transition1">
+      <property name="a_track">0</property>
+      <property name="b_track">1</property>
+      <property name="version">0.9</property>
+      <property name="mlt_service">frei0r.cairoblend</property>
+      <property name="disable">1</property>
+    </transition>
+    <transition id="transition2">
+      <property name="a_track">0</property>
+      <property name="b_track">2</property>
+      <property name="mlt_service">mix</property>
+      <property name="always_active">1</property>
+      <property name="combine">1</property>
+    </transition>
+    <transition id="transition3">
+      <property name="a_track">0</property>
+      <property name="b_track">3</property>
+      <property name="mlt_service">mix</property>
+      <property name="always_active">1</property>
+      <property name="combine">1</property>
+    </transition>
+    <transition id="transition4">
+      <property name="a_track">1</property>
+      <property name="b_track">3</property>
+      <property name="version">0.9</property>
+      <property name="mlt_service">frei0r.cairoblend</property>
+      <property name="disable">0</property>
+    </transition>
+    <transition id="transition5">
+      <property name="a_track">0</property>
+      <property name="b_track">4</property>
+      <property name="mlt_service">mix</property>
+      <property name="always_active">1</property>
+      <property name="combine">1</property>
+    </transition>
+  </tractor>
+</mlt>

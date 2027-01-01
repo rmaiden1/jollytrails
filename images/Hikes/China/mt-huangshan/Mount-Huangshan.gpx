@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mytracks="http://mytracks.stichling.info/myTracksGPX/1/0" creator="myTracks" version="1.1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+    <trk>
+        <name>Mount-Huangshan</name>
+        <extensions>
+            <mytracks:color red="0.000000" green="0.000000" blue="1.000000" alpha="1.000000"></mytracks:color>
+            <mytracks:area showArea="no" areaDistance="0.000000"></mytracks:area>
+            <mytracks:directionArrows showDirectionArrows="yes"></mytracks:directionArrows>
+            <mytracks:sync syncPhotosOniPhone="no"></mytracks:sync>
+            <mytracks:timezone offset="-420"></mytracks:timezone>
+        </extensions>
+        <trkseg>
+            <trkpt lat="30.12225299999999" lon="118.187692">
+                <ele>900.1</ele>
+                <time>2017-01-21T16:35:55Z</time>
+                <desc>Lat.=30.122253, Long.=118.187692, Alt.=900.100000m, Speed=0.000000Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.125744" lon="118.182481">
+                <ele>1011.3</ele>
+                <time>2017-01-21T17:01:26Z</time>
+                <desc>Lat.=30.125744, Long.=118.182481, Alt.=1011.300000m, Speed=1.490622Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.12604200000001" lon="118.182083">
+                <ele>1022.2</ele>
+                <time>2017-01-21T17:02:54Z</time>
+                <desc>Lat.=30.126042, Long.=118.182083, Alt.=1022.200000m, Speed=2.071143Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.126703" lon="118.180847">
+                <ele>1056.6</ele>
+                <time>2017-01-21T17:06:01Z</time>
+                <desc>Lat.=30.126703, Long.=118.180847, Alt.=1056.600000m, Speed=2.690563Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.128131" lon="118.179689">
+                <ele>1123.7</ele>
+                <time>2017-01-21T17:12:48Z</time>
+                <desc>Lat.=30.128131, Long.=118.179689, Alt.=1123.700000m, Speed=1.715519Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.129428" lon="118.177911">
+                <ele>1214.1</ele>
+                <time>2017-01-21T17:21:42Z</time>
+                <desc>Lat.=30.129428, Long.=118.177911, Alt.=1214.100000m, Speed=1.508042Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.129433" lon="118.177422">
+                <ele>1214.8</ele>
+                <time>2017-01-21T17:22:28Z</time>
+                <desc>Lat.=30.129433, Long.=118.177422, Alt.=1214.800000m, Speed=3.680719Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.129847" lon="118.176797">
+                <ele>1255.5</ele>
+                <time>2017-01-21T17:25:40Z</time>
+                <desc>Lat.=30.129847, Long.=118.176797, Alt.=1255.500000m, Speed=1.419571Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.132319" lon="118.175056">
+                <ele>1309.6</ele>
+                <time>2017-01-21T17:37:19Z</time>
+                <desc>Lat.=30.132319, Long.=118.175056, Alt.=1309.600000m, Speed=1.657611Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.1334" lon="118.173583">
+                <ele>1313.3</ele>
+                <time>2017-01-21T17:40:44Z</time>
+                <desc>Lat.=30.133400, Long.=118.173583, Alt.=1313.300000m, Speed=3.262511Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.134039" lon="118.172906">
+                <ele>1355.5</ele>
+                <time>2017-01-21T17:44:42Z</time>
+                <desc>Lat.=30.134039, Long.=118.172906, Alt.=1355.500000m, Speed=1.457709Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.134236" lon="118.1726">
+                <ele>1363.6</ele>
+                <time>2017-01-21T17:45:41Z</time>
+                <desc>Lat.=30.134236, Long.=118.172600, Alt.=1363.600000m, Speed=2.238427Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.134575" lon="118.172508">
+                <ele>1375.5</ele>
+                <time>2017-01-21T17:47:04Z</time>
+                <desc>Lat.=30.134575, Long.=118.172508, Alt.=1375.500000m, Speed=1.679396Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.136486" lon="118.170242">
+                <ele>1483.5</ele>
+                <time>2017-01-21T17:58:09Z</time>
+                <desc>Lat.=30.136486, Long.=118.170242, Alt.=1483.500000m, Speed=1.647699Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.136753" lon="118.170144">
+                <ele>1494.7</ele>
+                <time>2017-01-21T17:59:33Z</time>
+                <desc>Lat.=30.136753, Long.=118.170144, Alt.=1494.700000m, Speed=1.334941Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.13741700000001" lon="118.169608">
+                <ele>1551.1</ele>
+                <time>2017-01-21T18:09:42Z</time>
+                <desc>Lat.=30.137417, Long.=118.169608, Alt.=1551.100000m, Speed=0.532288Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.139233" lon="118.167542">
+                <ele>1694.5</ele>
+                <time>2017-01-21T18:25:25Z</time>
+                <desc>Lat.=30.139233, Long.=118.167542, Alt.=1694.500000m, Speed=1.081445Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.139242" lon="118.167511">
+                <ele>1694.2</ele>
+                <time>2017-01-21T18:25:58Z</time>
+                <desc>Lat.=30.139242, Long.=118.167511, Alt.=1694.200000m, Speed=0.342864Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.139339" lon="118.167611">
+                <ele>1688.5</ele>
+                <time>2017-01-21T18:27:57Z</time>
+                <desc>Lat.=30.139339, Long.=118.167611, Alt.=1688.500000m, Speed=0.437147Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.139361" lon="118.167633">
+                <ele>1686.9</ele>
+                <time>2017-01-21T18:29:00Z</time>
+                <desc>Lat.=30.139361, Long.=118.167633, Alt.=1686.900000m, Speed=0.184765Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.139028" lon="118.164833">
+                <ele>1764.4</ele>
+                <time>2017-01-21T18:38:21Z</time>
+                <desc>Lat.=30.139028, Long.=118.164833, Alt.=1764.400000m, Speed=1.744097Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.138961" lon="118.165367">
+                <ele>1767.9</ele>
+                <time>2017-01-21T18:41:20Z</time>
+                <desc>Lat.=30.138961, Long.=118.165367, Alt.=1767.900000m, Speed=1.043565Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.138972" lon="118.165375">
+                <ele>1767.5</ele>
+                <time>2017-01-21T18:41:33Z</time>
+                <desc>Lat.=30.138972, Long.=118.165375, Alt.=1767.500000m, Speed=0.400434Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.144547" lon="118.16635">
+                <ele>1602.2</ele>
+                <time>2017-01-21T19:58:59Z</time>
+                <desc>Lat.=30.144547, Long.=118.166350, Alt.=1602.200000m, Speed=0.485807Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.14447799999999" lon="118.166497">
+                <ele>1602.5</ele>
+                <time>2017-01-21T19:59:25Z</time>
+                <desc>Lat.=30.144478, Long.=118.166497, Alt.=1602.500000m, Speed=2.226885Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.143978" lon="118.158714">
+                <ele>1655.4</ele>
+                <time>2017-01-21T20:34:36Z</time>
+                <desc>Lat.=30.143978, Long.=118.158714, Alt.=1655.400000m, Speed=1.279791Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.143994" lon="118.158706">
+                <ele>1655.7</ele>
+                <time>2017-01-21T20:35:22Z</time>
+                <desc>Lat.=30.143994, Long.=118.158706, Alt.=1655.700000m, Speed=0.151719Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.143786" lon="118.158256">
+                <ele>1673.6</ele>
+                <time>2017-01-21T20:38:15Z</time>
+                <desc>Lat.=30.143786, Long.=118.158256, Alt.=1673.600000m, Speed=1.020993Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.143786" lon="118.158256">
+                <ele>1672.9</ele>
+                <time>2017-01-21T20:38:25Z</time>
+                <desc>Lat.=30.143786, Long.=118.158256, Alt.=1672.900000m, Speed=0.048333Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.143783" lon="118.158264">
+                <ele>1672.9</ele>
+                <time>2017-01-21T20:38:44Z</time>
+                <desc>Lat.=30.143783, Long.=118.158264, Alt.=1672.900000m, Speed=0.158863Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.14405" lon="118.157281">
+                <ele>1675</ele>
+                <time>2017-01-21T20:41:26Z</time>
+                <desc>Lat.=30.144050, Long.=118.157281, Alt.=1675.000000m, Speed=2.201686Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.144003" lon="118.157119">
+                <ele>1674</ele>
+                <time>2017-01-21T20:41:59Z</time>
+                <desc>Lat.=30.144003, Long.=118.157119, Alt.=1674.000000m, Speed=1.792436Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.144386" lon="118.156564">
+                <ele>1686.4</ele>
+                <time>2017-01-21T20:46:37Z</time>
+                <desc>Lat.=30.144386, Long.=118.156564, Alt.=1686.400000m, Speed=0.884166Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.144386" lon="118.156564">
+                <ele>1686.5</ele>
+                <time>2017-01-21T20:46:46Z</time>
+                <desc>Lat.=30.144386, Long.=118.156564, Alt.=1686.500000m, Speed=0.000000Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.144597" lon="118.156028">
+                <ele>1675.7</ele>
+                <time>2017-01-21T20:49:34Z</time>
+                <desc>Lat.=30.144597, Long.=118.156028, Alt.=1675.700000m, Speed=1.213483Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.140583" lon="118.157906">
+                <ele>1651</ele>
+                <time>2017-01-21T21:05:32Z</time>
+                <desc>Lat.=30.140583, Long.=118.157906, Alt.=1651.000000m, Speed=1.809338Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.14059200000001" lon="118.158311">
+                <ele>1634.7</ele>
+                <time>2017-01-21T21:06:58Z</time>
+                <desc>Lat.=30.140592, Long.=118.158311, Alt.=1634.700000m, Speed=1.630798Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.140572" lon="118.158836">
+                <ele>1627.8</ele>
+                <time>2017-01-21T21:08:32Z</time>
+                <desc>Lat.=30.140572, Long.=118.158836, Alt.=1627.800000m, Speed=1.935322Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.139031" lon="118.158256">
+                <ele>1701.1</ele>
+                <time>2017-01-21T21:18:11Z</time>
+                <desc>Lat.=30.139031, Long.=118.158256, Alt.=1701.100000m, Speed=1.120414Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.138394" lon="118.158706">
+                <ele>1702.7</ele>
+                <time>2017-01-21T21:20:53Z</time>
+                <desc>Lat.=30.138394, Long.=118.158706, Alt.=1702.700000m, Speed=1.844529Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.138394" lon="118.158706">
+                <ele>1703.3</ele>
+                <time>2017-01-21T21:21:00Z</time>
+                <desc>Lat.=30.138394, Long.=118.158706, Alt.=1703.300000m, Speed=0.069047Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.137797" lon="118.158814">
+                <ele>1722.3</ele>
+                <time>2017-01-21T21:25:27Z</time>
+                <desc>Lat.=30.137797, Long.=118.158814, Alt.=1722.300000m, Speed=0.905945Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.137794" lon="118.158814">
+                <ele>1723.9</ele>
+                <time>2017-01-21T21:25:40Z</time>
+                <desc>Lat.=30.137794, Long.=118.158814, Alt.=1723.900000m, Speed=0.091070Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.137794" lon="118.158814">
+                <ele>1724.9</ele>
+                <time>2017-01-21T21:25:57Z</time>
+                <desc>Lat.=30.137794, Long.=118.158814, Alt.=1724.900000m, Speed=0.000000Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.13635799999999" lon="118.158858">
+                <ele>1748.4</ele>
+                <time>2017-01-21T21:35:28Z</time>
+                <desc>Lat.=30.136358, Long.=118.158858, Alt.=1748.400000m, Speed=1.007067Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.134481" lon="118.163361">
+                <ele>1819.7</ele>
+                <time>2017-01-21T21:48:21Z</time>
+                <desc>Lat.=30.134481, Long.=118.163361, Alt.=1819.700000m, Speed=2.238746Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.134669" lon="118.163383">
+                <ele>1822.1</ele>
+                <time>2017-01-21T21:50:27Z</time>
+                <desc>Lat.=30.134669, Long.=118.163383, Alt.=1822.100000m, Speed=0.600319Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.13015799999999" lon="118.161872">
+                <ele>1792.2</ele>
+                <time>2017-01-21T22:16:32Z</time>
+                <desc>Lat.=30.130158, Long.=118.161872, Alt.=1792.200000m, Speed=1.201283Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.129125" lon="118.163003">
+                <ele>1768.3</ele>
+                <time>2017-01-21T22:22:38Z</time>
+                <desc>Lat.=30.129125, Long.=118.163003, Alt.=1768.300000m, Speed=1.555988Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.12825" lon="118.163803">
+                <ele>1676.8</ele>
+                <time>2017-01-21T22:28:49Z</time>
+                <desc>Lat.=30.128250, Long.=118.163803, Alt.=1676.800000m, Speed=1.203621Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.12735799999999" lon="118.163742">
+                <ele>1665</ele>
+                <time>2017-01-21T22:30:44Z</time>
+                <desc>Lat.=30.127358, Long.=118.163742, Alt.=1665.000000m, Speed=3.110375Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.126928" lon="118.163842">
+                <ele>1701.4</ele>
+                <time>2017-01-21T22:36:08Z</time>
+                <desc>Lat.=30.126928, Long.=118.163842, Alt.=1701.400000m, Speed=0.541905Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.125636" lon="118.165939">
+                <ele>1726.5</ele>
+                <time>2017-01-21T22:41:45Z</time>
+                <desc>Lat.=30.125636, Long.=118.165939, Alt.=1726.500000m, Speed=2.645154Km/h</desc>
+            </trkpt>
+            <trkpt lat="30.126403" lon="118.168036">
+                <ele>1675.1</ele>
+                <time>2017-01-21T22:47:08Z</time>
+                <desc>Lat.=30.126403, Long.=118.168036, Alt.=1675.100000m, Speed=2.440543Km/h</desc>
+            </trkpt>
+        </trkseg>
+    </trk>
+</gpx>

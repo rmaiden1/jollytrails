@@ -1,0 +1,278 @@
+<?xml version="1.0"?>
+<gpx xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" version="1.1" creator="http://www.delorme.com" xmlns="http://www.topografix.com/GPX/1/1">
+  <wpt lat="39.103766" lon="-119.895016">
+    <time>2017-08-13T17:58:38</time>
+    <name>Waypoint 1</name>
+    <desc />
+  </wpt>
+  <trk>
+    <name>Richard Maiden (3980306)</name>
+    <desc>Richard Maiden (3980306)</desc>
+    <trkseg>
+      <trkpt lat="38.751558" lon="-120.003146">
+        <ele>2435.38</ele>
+        <time>2017-08-17T13:43:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.751515" lon="-120.00319">
+        <ele>2451.98</ele>
+        <time>2017-08-17T13:53:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.749273" lon="-120.00377">
+        <ele>2435.38</ele>
+        <time>2017-08-17T16:03:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.743705" lon="-120.005035">
+        <ele>2502.05</ele>
+        <time>2017-08-17T16:13:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.738886" lon="-120.004648">
+        <ele>2577.87</ele>
+        <time>2017-08-17T16:23:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.731763" lon="-120.00392">
+        <ele>2552.50</ele>
+        <time>2017-08-17T16:33:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.72745" lon="-120.008318">
+        <ele>2555.31</ele>
+        <time>2017-08-17T16:43:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.722901" lon="-120.011043">
+        <ele>2552.50</ele>
+        <time>2017-08-17T16:53:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.722225" lon="-120.012116">
+        <ele>2549.68</ele>
+        <time>2017-08-17T17:03:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.722203" lon="-120.012116">
+        <ele>2544.06</ele>
+        <time>2017-08-17T17:13:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.723426" lon="-120.013253">
+        <ele>2549.68</ele>
+        <time>2017-08-17T17:23:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.728373" lon="-120.018768">
+        <ele>2541.25</ele>
+        <time>2017-08-17T17:33:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.733683" lon="-120.022266">
+        <ele>2530.03</ele>
+        <time>2017-08-17T17:43:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.736473" lon="-120.02806">
+        <ele>2560.94</ele>
+        <time>2017-08-17T17:53:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.738661" lon="-120.031815">
+        <ele>2617.53</ele>
+        <time>2017-08-17T18:03:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.741376" lon="-120.034046">
+        <ele>2651.72</ele>
+        <time>2017-08-17T18:13:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.742385" lon="-120.034368">
+        <ele>2620.38</ele>
+        <time>2017-08-17T18:23:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.742375" lon="-120.034475">
+        <ele>2628.90</ele>
+        <time>2017-08-17T18:33:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.74379" lon="-120.034196">
+        <ele>2623.21</ele>
+        <time>2017-08-17T18:43:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.742256" lon="-120.038616">
+        <ele>2654.58</ele>
+        <time>2017-08-17T18:53:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.741611" lon="-120.044881">
+        <ele>2680.35</ele>
+        <time>2017-08-17T19:03:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.746816" lon="-120.048186">
+        <ele>2703.34</ele>
+        <time>2017-08-17T19:13:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.751386" lon="-120.051426">
+        <ele>2735.09</ele>
+        <time>2017-08-17T19:23:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.757201" lon="-120.051255">
+        <ele>2723.53</ele>
+        <time>2017-08-17T19:33:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.761718" lon="-120.049818">
+        <ele>2651.72</ele>
+        <time>2017-08-17T19:43:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.767125" lon="-120.048293">
+        <ele>2609.01</ele>
+        <time>2017-08-17T19:53:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.769465" lon="-120.048851">
+        <ele>2680.35</ele>
+        <time>2017-08-17T20:03:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.769518" lon="-120.04896">
+        <ele>2643.15</ele>
+        <time>2017-08-17T20:13:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.773488" lon="-120.050676">
+        <ele>2637.45</ele>
+        <time>2017-08-17T20:23:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.779581" lon="-120.05192">
+        <ele>2589.18</ele>
+        <time>2017-08-17T20:33:30Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.781191" lon="-120.04529">
+        <ele>2683.22</ele>
+        <time>2017-08-17T20:43:45Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.785558" lon="-120.042006">
+        <ele>2671.75</ele>
+        <time>2017-08-17T20:53:45Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.787831" lon="-120.043745">
+        <ele>2589.18</ele>
+        <time>2017-08-17T21:03:45Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.787886" lon="-120.04368">
+        <ele>2583.52</ele>
+        <time>2017-08-17T21:13:45Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.788336" lon="-120.039903">
+        <ele>2513.22</ele>
+        <time>2017-08-17T21:23:45Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.790631" lon="-120.03675">
+        <ele>2460.30</ele>
+        <time>2017-08-17T21:33:45Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.794763" lon="-120.035976">
+        <ele>2416.07</ele>
+        <time>2017-08-17T21:43:45Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.796405" lon="-120.035826">
+        <ele>2377.61</ele>
+        <time>2017-08-17T21:53:45Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.798143" lon="-120.036191">
+        <ele>2317.62</ele>
+        <time>2017-08-17T22:03:45Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.801748" lon="-120.035505">
+        <ele>2293.24</ele>
+        <time>2017-08-17T22:13:45Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.80207" lon="-120.0319">
+        <ele>2274.34</ele>
+        <time>2017-08-17T22:23:45Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.805363" lon="-120.027951">
+        <ele>2274.34</ele>
+        <time>2017-08-17T22:33:45Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.80973" lon="-120.028853">
+        <ele>2271.65</ele>
+        <time>2017-08-17T22:43:45Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+      <trkpt lat="38.81327" lon="-120.031278">
+        <ele>2263.57</ele>
+        <time>2017-08-17T22:53:45Z</time>
+        <desc />
+        <fix>none</fix>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

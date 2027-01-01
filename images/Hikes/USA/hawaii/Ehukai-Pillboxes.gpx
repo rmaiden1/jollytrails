@@ -1,0 +1,105 @@
+<?xml version="1.0"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" creator="AllTrails.com" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name><![CDATA[Trail Planner Map]]></name>
+    <desc><![CDATA[]]></desc>
+    <link href="http://www.alltrails.com">
+      <text>AllTrails, Inc.</text>
+    </link>
+    <bounds minlat="21.6622" minlon="-158.04982" maxlat="21.66639" maxlon="-158.03962"/>
+  </metadata>
+  <rte>
+    <name><![CDATA[]]></name>
+    <desc><![CDATA[]]></desc>
+    <src>AllTrails</src>
+    <rtept lat="21.6647" lon="-158.04982"/>
+    <rtept lat="21.66467" lon="-158.04977"/>
+    <rtept lat="21.66447" lon="-158.04955"/>
+    <rtept lat="21.66447" lon="-158.04921"/>
+    <rtept lat="21.66413" lon="-158.04876"/>
+    <rtept lat="21.66383" lon="-158.04826"/>
+    <rtept lat="21.66357" lon="-158.04814"/>
+    <rtept lat="21.66361" lon="-158.04796"/>
+    <rtept lat="21.66333" lon="-158.04715"/>
+    <rtept lat="21.66293" lon="-158.04687"/>
+    <rtept lat="21.66295" lon="-158.04651"/>
+    <rtept lat="21.66329" lon="-158.04627"/>
+    <rtept lat="21.66355" lon="-158.04625"/>
+    <rtept lat="21.66353" lon="-158.04603"/>
+    <rtept lat="21.66385" lon="-158.04559"/>
+    <rtept lat="21.66405" lon="-158.04537"/>
+    <rtept lat="21.66425" lon="-158.0453"/>
+    <rtept lat="21.66484" lon="-158.04455"/>
+    <rtept lat="21.6656" lon="-158.04433"/>
+    <rtept lat="21.66559" lon="-158.04372"/>
+    <rtept lat="21.66592" lon="-158.0433"/>
+    <rtept lat="21.66639" lon="-158.04315"/>
+    <rtept lat="21.66639" lon="-158.04315"/>
+    <rtept lat="21.66633" lon="-158.04301"/>
+    <rtept lat="21.66626" lon="-158.04291"/>
+    <rtept lat="21.66621" lon="-158.04284"/>
+    <rtept lat="21.66621" lon="-158.04284"/>
+    <rtept lat="21.66611" lon="-158.04275"/>
+    <rtept lat="21.66597" lon="-158.04266"/>
+    <rtept lat="21.66584" lon="-158.04262"/>
+    <rtept lat="21.66574" lon="-158.04265"/>
+    <rtept lat="21.66562" lon="-158.04273"/>
+    <rtept lat="21.66548" lon="-158.04286"/>
+    <rtept lat="21.66539" lon="-158.04298"/>
+    <rtept lat="21.66527" lon="-158.04305"/>
+    <rtept lat="21.66508" lon="-158.0431"/>
+    <rtept lat="21.66487" lon="-158.0431"/>
+    <rtept lat="21.66456" lon="-158.04314"/>
+    <rtept lat="21.66422" lon="-158.04317"/>
+    <rtept lat="21.66398" lon="-158.04314"/>
+    <rtept lat="21.66384" lon="-158.04305"/>
+    <rtept lat="21.66369" lon="-158.04283"/>
+    <rtept lat="21.66353" lon="-158.04263"/>
+    <rtept lat="21.6634" lon="-158.04248"/>
+    <rtept lat="21.66324" lon="-158.04231"/>
+    <rtept lat="21.66324" lon="-158.04231"/>
+    <rtept lat="21.66304" lon="-158.04192"/>
+    <rtept lat="21.66288" lon="-158.04146"/>
+    <rtept lat="21.66283" lon="-158.04122"/>
+    <rtept lat="21.66276" lon="-158.0409"/>
+    <rtept lat="21.66265" lon="-158.04065"/>
+    <rtept lat="21.66251" lon="-158.04054"/>
+    <rtept lat="21.66235" lon="-158.04033"/>
+    <rtept lat="21.6622" lon="-158.03997"/>
+    <rtept lat="21.6622" lon="-158.03997"/>
+    <rtept lat="21.66256" lon="-158.03984"/>
+    <rtept lat="21.66277" lon="-158.03984"/>
+    <rtept lat="21.66323" lon="-158.03981"/>
+    <rtept lat="21.66368" lon="-158.03963"/>
+    <rtept lat="21.66405" lon="-158.03962"/>
+    <rtept lat="21.66426" lon="-158.04009"/>
+    <rtept lat="21.66447" lon="-158.04055"/>
+    <rtept lat="21.66421" lon="-158.0409"/>
+    <rtept lat="21.66447" lon="-158.04131"/>
+    <rtept lat="21.66498" lon="-158.04113"/>
+    <rtept lat="21.66536" lon="-158.04154"/>
+    <rtept lat="21.66592" lon="-158.04214"/>
+    <rtept lat="21.66621" lon="-158.0425"/>
+    <rtept lat="21.66611" lon="-158.04286"/>
+    <rtept lat="21.66632" lon="-158.0434"/>
+    <rtept lat="21.66589" lon="-158.04314"/>
+    <rtept lat="21.66552" lon="-158.04372"/>
+    <rtept lat="21.66552" lon="-158.04419"/>
+    <rtept lat="21.66485" lon="-158.04447"/>
+    <rtept lat="21.66449" lon="-158.04491"/>
+    <rtept lat="21.66413" lon="-158.04535"/>
+    <rtept lat="21.66369" lon="-158.04583"/>
+    <rtept lat="21.66331" lon="-158.04614"/>
+    <rtept lat="21.66312" lon="-158.04642"/>
+    <rtept lat="21.66322" lon="-158.04646"/>
+    <rtept lat="21.66304" lon="-158.0467"/>
+    <rtept lat="21.6633" lon="-158.04704"/>
+    <rtept lat="21.66355" lon="-158.04746"/>
+    <rtept lat="21.66379" lon="-158.04789"/>
+    <rtept lat="21.66379" lon="-158.04816"/>
+    <rtept lat="21.66413" lon="-158.04862"/>
+    <rtept lat="21.66446" lon="-158.04908"/>
+    <rtept lat="21.66456" lon="-158.04961"/>
+    <rtept lat="21.6647" lon="-158.04982"/>
+  </rte>
+</gpx>

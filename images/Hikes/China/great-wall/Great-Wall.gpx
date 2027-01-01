@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mytracks="http://mytracks.stichling.info/myTracksGPX/1/0" creator="myTracks" version="1.1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+    <trk>
+        <name>Great-wall</name>
+        <extensions>
+            <mytracks:color red="0.000000" green="0.000000" blue="1.000000" alpha="1.000000"></mytracks:color>
+            <mytracks:area showArea="no" areaDistance="0.000000"></mytracks:area>
+            <mytracks:directionArrows showDirectionArrows="yes"></mytracks:directionArrows>
+            <mytracks:sync syncPhotosOniPhone="no"></mytracks:sync>
+            <mytracks:timezone offset="-420"></mytracks:timezone>
+        </extensions>
+        <trkseg>
+            <trkpt lat="40.684864" lon="117.164253">
+                <ele>236.7</ele>
+                <time>2015-05-30T15:59:12Z</time>
+                <desc>Lat.=40.684864, Long.=117.164253, Alt.=236.700000m, Speed=0.000000Km/h</desc>
+            </trkpt>
+            <trkpt lat="40.68485" lon="117.164253">
+                <ele>236.3</ele>
+                <time>2015-05-30T16:01:05Z</time>
+                <desc>Lat.=40.684850, Long.=117.164253, Alt.=236.300000m, Speed=0.049697Km/h</desc>
+            </trkpt>
+            <trkpt lat="40.684281" lon="117.166336">
+                <ele>282.3</ele>
+                <time>2015-05-30T16:10:54Z</time>
+                <desc>Lat.=40.684281, Long.=117.166336, Alt.=282.300000m, Speed=1.141043Km/h</desc>
+            </trkpt>
+            <trkpt lat="40.691975" lon="117.171464">
+                <ele>340.9</ele>
+                <time>2015-05-30T16:33:00Z</time>
+                <desc>Lat.=40.691975, Long.=117.171464, Alt.=340.900000m, Speed=2.602490Km/h</desc>
+            </trkpt>
+            <trkpt lat="40.69219200000001" lon="117.171919">
+                <ele>347.2</ele>
+                <time>2015-05-30T16:33:47Z</time>
+                <desc>Lat.=40.692192, Long.=117.171919, Alt.=347.200000m, Speed=3.471247Km/h</desc>
+            </trkpt>
+            <trkpt lat="40.69242200000001" lon="117.173064">
+                <ele>355.9</ele>
+                <time>2015-05-30T16:35:41Z</time>
+                <desc>Lat.=40.692422, Long.=117.173064, Alt.=355.900000m, Speed=3.153654Km/h</desc>
+            </trkpt>
+            <trkpt lat="40.692853" lon="117.174575">
+                <ele>340.4</ele>
+                <time>2015-05-30T16:39:21Z</time>
+                <desc>Lat.=40.692853, Long.=117.174575, Alt.=340.400000m, Speed=2.227236Km/h</desc>
+            </trkpt>
+            <trkpt lat="40.695889" lon="117.177619">
+                <ele>404.3</ele>
+                <time>2015-05-30T16:53:46Z</time>
+                <desc>Lat.=40.695889, Long.=117.177619, Alt.=404.300000m, Speed=1.764870Km/h</desc>
+            </trkpt>
+            <trkpt lat="40.693833" lon="117.196289">
+                <ele>426.8</ele>
+                <time>2015-05-30T17:40:34Z</time>
+                <desc>Lat.=40.693833, Long.=117.196289, Alt.=426.800000m, Speed=2.039143Km/h</desc>
+            </trkpt>
+            <trkpt lat="40.693003" lon="117.198611">
+                <ele>0</ele>
+                <time>2015-05-30T17:45:14Z</time>
+                <desc>Lat.=40.693003, Long.=117.198611, Alt.=0.000000m, Speed=2.782671Km/h</desc>
+            </trkpt>
+            <trkpt lat="40.67814200000001" lon="117.228819">
+                <ele>470.1</ele>
+                <time>2015-05-30T19:55:17Z</time>
+                <desc>Lat.=40.678142, Long.=117.228819, Alt.=470.100000m, Speed=1.400776Km/h</desc>
+            </trkpt>
+            <trkpt lat="40.67552200000001" lon="117.234825">
+                <ele>493.1</ele>
+                <time>2015-05-30T20:28:14Z</time>
+                <desc>Lat.=40.675522, Long.=117.234825, Alt.=493.100000m, Speed=1.063968Km/h</desc>
+            </trkpt>
+            <trkpt lat="40.677967" lon="117.248114">
+                <ele>0</ele>
+                <time>2015-05-30T20:32:25Z</time>
+                <desc>Lat.=40.677967, Long.=117.248114, Alt.=0.000000m, Speed=16.539480Km/h</desc>
+            </trkpt>
+            <trkpt lat="40.67530000000001" lon="117.236519">
+                <ele>478.3</ele>
+                <time>2015-05-30T20:36:11Z</time>
+                <desc>Lat.=40.675300, Long.=117.236519, Alt.=478.300000m, Speed=16.276318Km/h</desc>
+            </trkpt>
+            <trkpt lat="40.676933" lon="117.24295">
+                <ele>495.2</ele>
+                <time>2015-05-30T20:50:01Z</time>
+                <desc>Lat.=40.676933, Long.=117.242950, Alt.=495.200000m, Speed=2.480630Km/h</desc>
+            </trkpt>
+            <trkpt lat="40.678783" lon="117.250833">
+                <ele>0</ele>
+                <time>2015-05-30T21:26:07Z</time>
+                <desc>Lat.=40.678783, Long.=117.250833, Alt.=0.000000m, Speed=1.156561Km/h</desc>
+            </trkpt>
+            <trkpt lat="40.64405799999999" lon="117.259186">
+                <ele>289.5</ele>
+                <time>2015-05-30T23:12:59Z</time>
+                <desc>Lat.=40.644058, Long.=117.259186, Alt.=289.500000m, Speed=2.203681Km/h</desc>
+            </trkpt>
+        </trkseg>
+    </trk>
+</gpx>

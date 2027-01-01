@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mytracks="http://mytracks.stichling.info/myTracksGPX/1/0" creator="myTracks" version="1.1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+    <trk>
+        <name>Track00000000</name>
+        <extensions>
+            <mytracks:color red="0.000000" green="0.000000" blue="1.000000" alpha="1.000000"></mytracks:color>
+            <mytracks:area showArea="no" areaDistance="0.000000"></mytracks:area>
+            <mytracks:directionArrows showDirectionArrows="yes"></mytracks:directionArrows>
+            <mytracks:sync syncPhotosOniPhone="no"></mytracks:sync>
+            <mytracks:timezone offset="0"></mytracks:timezone>
+        </extensions>
+        <trkseg>
+            <trkpt lat="50.622994" lon="-2.268478">
+                <ele>106.9</ele>
+                <time>2016-02-27T09:39:37Z</time>
+                <desc>Lat.=50.622994, Long.=-2.268478, Alt.=106.900000m, Speed=0.000000Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.622983" lon="-2.268464">
+                <ele>104.2</ele>
+                <time>2016-02-27T09:39:46Z</time>
+                <desc>Lat.=50.622983, Long.=-2.268464, Alt.=104.200000m, Speed=0.629730Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.622281" lon="-2.275339">
+                <ele>24.2</ele>
+                <time>2016-02-27T09:48:18Z</time>
+                <desc>Lat.=50.622281, Long.=-2.275339, Alt.=24.200000m, Speed=3.454014Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.622008" lon="-2.275764">
+                <ele>27.7</ele>
+                <time>2016-02-27T09:49:17Z</time>
+                <desc>Lat.=50.622008, Long.=-2.275764, Alt.=27.700000m, Speed=2.603368Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.622017" lon="-2.275706">
+                <ele>27.5</ele>
+                <time>2016-02-27T09:49:33Z</time>
+                <desc>Lat.=50.622017, Long.=-2.275706, Alt.=27.500000m, Speed=0.947595Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.622847" lon="-2.283806">
+                <ele>84.8</ele>
+                <time>2016-02-27T10:00:27Z</time>
+                <desc>Lat.=50.622847, Long.=-2.283806, Alt.=84.800000m, Speed=3.186171Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.624206" lon="-2.295072">
+                <ele>95.09999999999999</ele>
+                <time>2016-02-27T10:21:17Z</time>
+                <desc>Lat.=50.624206, Long.=-2.295072, Alt.=95.100000m, Speed=2.329869Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.629917" lon="-2.326131">
+                <ele>153</ele>
+                <time>2016-02-27T11:03:26Z</time>
+                <desc>Lat.=50.629917, Long.=-2.326131, Alt.=153.000000m, Speed=3.247011Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.631767" lon="-2.3489">
+                <ele>4.8</ele>
+                <time>2016-02-27T11:34:27Z</time>
+                <desc>Lat.=50.631767, Long.=-2.348900, Alt.=4.800000m, Speed=3.132014Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.638031" lon="-2.388922">
+                <ele>85.7</ele>
+                <time>2016-02-27T13:45:18Z</time>
+                <desc>Lat.=50.638031, Long.=-2.388922, Alt.=85.700000m, Speed=1.333105Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.638031" lon="-2.388947">
+                <ele>84.8</ele>
+                <time>2016-02-27T13:45:26Z</time>
+                <desc>Lat.=50.638031, Long.=-2.388947, Alt.=84.800000m, Speed=0.793505Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.637986" lon="-2.390061">
+                <ele>76.40000000000001</ele>
+                <time>2016-02-27T13:47:12Z</time>
+                <desc>Lat.=50.637986, Long.=-2.390061, Alt.=76.400000m, Speed=2.673524Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.6356" lon="-2.411178">
+                <ele>47.5</ele>
+                <time>2016-02-27T14:23:51Z</time>
+                <desc>Lat.=50.635600, Long.=-2.411178, Alt.=47.500000m, Speed=2.476445Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.635589" lon="-2.411222">
+                <ele>47.1</ele>
+                <time>2016-02-27T14:24:08Z</time>
+                <desc>Lat.=50.635589, Long.=-2.411222, Alt.=47.100000m, Speed=0.706504Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.633172" lon="-2.431017">
+                <ele>6.1</ele>
+                <time>2016-02-27T14:50:54Z</time>
+                <desc>Lat.=50.633172, Long.=-2.431017, Alt.=6.100000m, Speed=3.186920Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.633167" lon="-2.431008">
+                <ele>5.2</ele>
+                <time>2016-02-27T14:51:29Z</time>
+                <desc>Lat.=50.633167, Long.=-2.431008, Alt.=5.200000m, Speed=0.087339Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.622928" lon="-2.445611">
+                <ele>10.2</ele>
+                <time>2016-02-27T15:11:15Z</time>
+                <desc>Lat.=50.622928, Long.=-2.445611, Alt.=10.200000m, Speed=4.660360Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.607803" lon="-2.455078">
+                <ele>16.4</ele>
+                <time>2016-02-27T17:52:50Z</time>
+                <desc>Lat.=50.607803, Long.=-2.455078, Alt.=16.400000m, Speed=0.671954Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.617917" lon="-2.518125">
+                <ele>3</ele>
+                <time>2016-02-28T10:32:46Z</time>
+                <desc>Lat.=50.617917, Long.=-2.518125, Alt.=3.000000m, Speed=0.275330Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.630675" lon="-2.557197">
+                <ele>3.1</ele>
+                <time>2016-02-28T11:28:14Z</time>
+                <desc>Lat.=50.630675, Long.=-2.557197, Alt.=3.100000m, Speed=3.353245Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.630653" lon="-2.557147">
+                <ele>1.3</ele>
+                <time>2016-02-28T11:28:38Z</time>
+                <desc>Lat.=50.630653, Long.=-2.557147, Alt.=1.300000m, Speed=0.643813Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.647633" lon="-2.561069">
+                <ele>14.7</ele>
+                <time>2016-02-28T11:58:30Z</time>
+                <desc>Lat.=50.647633, Long.=-2.561069, Alt.=14.700000m, Speed=3.833518Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.657117" lon="-2.583158">
+                <ele>31.8</ele>
+                <time>2016-02-28T12:36:04Z</time>
+                <desc>Lat.=50.657117, Long.=-2.583158, Alt.=31.800000m, Speed=3.003870Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.657111" lon="-2.583214">
+                <ele>63.1</ele>
+                <time>2016-02-28T12:36:19Z</time>
+                <desc>Lat.=50.657111, Long.=-2.583214, Alt.=63.100000m, Speed=0.960738Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.657681" lon="-2.587922">
+                <ele>80.90000000000001</ele>
+                <time>2016-02-28T12:41:32Z</time>
+                <desc>Lat.=50.657681, Long.=-2.587922, Alt.=80.900000m, Speed=3.886132Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.6577" lon="-2.587897">
+                <ele>81.2</ele>
+                <time>2016-02-28T12:42:08Z</time>
+                <desc>Lat.=50.657700, Long.=-2.587897, Alt.=81.200000m, Speed=0.275149Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.659869" lon="-2.595567">
+                <ele>44.2</ele>
+                <time>2016-02-28T12:52:52Z</time>
+                <desc>Lat.=50.659869, Long.=-2.595567, Alt.=44.200000m, Speed=3.309417Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.664058" lon="-2.602425">
+                <ele>52.7</ele>
+                <time>2016-02-28T14:23:16Z</time>
+                <desc>Lat.=50.664058, Long.=-2.602425, Alt.=52.700000m, Speed=0.445548Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.664058" lon="-2.602425">
+                <ele>52.3</ele>
+                <time>2016-02-28T14:23:28Z</time>
+                <desc>Lat.=50.664058, Long.=-2.602425, Alt.=52.300000m, Speed=0.000000Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.661153" lon="-2.605753">
+                <ele>141.7</ele>
+                <time>2016-02-28T14:30:20Z</time>
+                <desc>Lat.=50.661153, Long.=-2.605753, Alt.=141.700000m, Speed=3.488231Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.663322" lon="-2.634156">
+                <ele>14</ele>
+                <time>2016-02-28T15:04:23Z</time>
+                <desc>Lat.=50.663322, Long.=-2.634156, Alt.=14.000000m, Speed=3.553257Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.66335" lon="-2.634147">
+                <ele>18.2</ele>
+                <time>2016-02-28T15:04:31Z</time>
+                <desc>Lat.=50.663350, Long.=-2.634147, Alt.=18.200000m, Speed=1.430352Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.686458" lon="-2.691328">
+                <ele>2.6</ele>
+                <time>2016-02-28T16:22:33Z</time>
+                <desc>Lat.=50.686458, Long.=-2.691328, Alt.=2.600000m, Speed=3.674506Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.691856" lon="-2.709389">
+                <ele>6.5</ele>
+                <time>2016-02-28T16:42:29Z</time>
+                <desc>Lat.=50.691856, Long.=-2.709389, Alt.=6.500000m, Speed=4.234469Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.691903" lon="-2.709414">
+                <ele>7.4</ele>
+                <time>2016-02-28T16:42:45Z</time>
+                <desc>Lat.=50.691903, Long.=-2.709414, Alt.=7.400000m, Speed=1.240930Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.694953" lon="-2.717078">
+                <ele>29</ele>
+                <time>2016-02-28T16:53:17Z</time>
+                <desc>Lat.=50.694953, Long.=-2.717078, Alt.=29.000000m, Speed=3.631515Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.7032" lon="-2.739486">
+                <ele>1.8</ele>
+                <time>2016-02-28T17:24:29Z</time>
+                <desc>Lat.=50.703200, Long.=-2.739486, Alt.=1.800000m, Speed=3.510152Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.704608" lon="-2.744381">
+                <ele>1.8</ele>
+                <time>2016-02-28T17:41:33Z</time>
+                <desc>Lat.=50.704608, Long.=-2.744381, Alt.=1.800000m, Speed=1.331042Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.720681" lon="-2.814897">
+                <ele>103</ele>
+                <time>2016-02-29T10:05:38Z</time>
+                <desc>Lat.=50.720681, Long.=-2.814897, Alt.=103.000000m, Speed=0.321734Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.720019" lon="-2.812556">
+                <ele>83.09999999999999</ele>
+                <time>2016-02-29T10:08:21Z</time>
+                <desc>Lat.=50.720019, Long.=-2.812556, Alt.=83.100000m, Speed=3.986385Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.720136" lon="-2.808781">
+                <ele>133.3</ele>
+                <time>2016-02-29T10:17:26Z</time>
+                <desc>Lat.=50.720136, Long.=-2.808781, Alt.=133.300000m, Speed=1.757546Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.720153" lon="-2.808747">
+                <ele>128.1</ele>
+                <time>2016-02-29T10:18:11Z</time>
+                <desc>Lat.=50.720153, Long.=-2.808747, Alt.=128.100000m, Speed=0.243982Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.719997" lon="-2.801225">
+                <ele>151</ele>
+                <time>2016-02-29T10:27:36Z</time>
+                <desc>Lat.=50.719997, Long.=-2.801225, Alt.=151.000000m, Speed=3.375858Km/h</desc>
+            </trkpt>
+            <trkpt lat="50.719997" lon="-2.801225">
+                <ele>150.5</ele>
+                <time>2016-02-29T10:28:16Z</time>
+                <desc>Lat.=50.719997, Long.=-2.801225, Alt.=150.500000m, Speed=0.000000Km/h</desc>
+            </trkpt>
+        </trkseg>
+    </trk>
+</gpx>

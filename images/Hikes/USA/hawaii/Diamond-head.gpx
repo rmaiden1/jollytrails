@@ -1,0 +1,178 @@
+<?xml version="1.0"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" creator="AllTrails.com" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name><![CDATA[Trail Planner Map]]></name>
+    <desc><![CDATA[]]></desc>
+    <link href="http://www.alltrails.com">
+      <text>AllTrails, Inc.</text>
+    </link>
+    <bounds minlat="21.25945" minlon="-157.81169" maxlat="21.26391" maxlon="-157.80519"/>
+  </metadata>
+  <wpt lat="21.2632507" lon="-157.8046882">
+    <name><![CDATA[Trail head]]></name>
+    <desc><![CDATA[After paying the $5 fee, park in the lot and head to the corner farthest from the entrance to begin the hike.
+
+The trail starts along a (fairly) flat paved path.  After about five minutes you will reach the end of the paved path and the beginning of the dirt trail.]]></desc>
+  </wpt>
+  <wpt lat="21.261291" lon="-157.8103182">
+    <name><![CDATA[Lookout]]></name>
+    <desc><![CDATA[After about 15 minutes from the start you will arrive at the first lookout, where you can also rest from the switchbacks while admiring the eastern half of the island over the far side of the crater.]]></desc>
+  </wpt>
+  <wpt lat="21.2610935" lon="-157.8105864">
+    <name><![CDATA[Stairs]]></name>
+    <desc><![CDATA[Very soon after the lookout you will reach the first set of stairs. After climbing the 74 steps you will arrive at the first tunnel.]]></desc>
+  </wpt>
+  <wpt lat="21.260931" lon="-157.8106669">
+    <name><![CDATA[Tunnel]]></name>
+    <desc><![CDATA[If you are afraid of the dark you may have a little trouble with the first tunnel, but it shouldn't be too bad. After climbing more than 200 feet through the tunnel you will arrive at the other side, looking straight up at the second set of stairs.]]></desc>
+  </wpt>
+  <wpt lat="21.2606011" lon="-157.8110987">
+    <name><![CDATA[Stairs]]></name>
+    <desc><![CDATA[The second set of 99 stairs is a bit tougher than the first, but there is a rest area and a lookout spot near the bottom if you want to catch your breath before proceeding.]]></desc>
+  </wpt>
+  <wpt lat="21.2600237" lon="-157.8115144">
+    <name><![CDATA[More tunnels and stairs]]></name>
+    <desc><![CDATA[After a short tunnel and a climb up a three-story metal spiral staircase you will arrive at the fire control station lookout. Another 54 steps brings you to the Diamond Head Observation Station.]]></desc>
+  </wpt>
+  <wpt lat="21.2597837" lon="-157.8117639">
+    <name><![CDATA[Observation Bunker]]></name>
+    <desc><![CDATA[Finally you can relax; you have reached the top. On a clear day you will see what seems like forever. Look down on busy Waikiki and see people laying on the beach and playing in the water.
+
+The hike down is much easier and should take less than 30 minutes.]]></desc>
+  </wpt>
+  <rte>
+    <name><![CDATA[]]></name>
+    <desc><![CDATA[]]></desc>
+    <src>AllTrails</src>
+    <rtept lat="21.26344" lon="-157.80519"/>
+    <rtept lat="21.26345" lon="-157.80542"/>
+    <rtept lat="21.26346" lon="-157.80555"/>
+    <rtept lat="21.26343" lon="-157.80575"/>
+    <rtept lat="21.26344" lon="-157.80589"/>
+    <rtept lat="21.26351" lon="-157.80605"/>
+    <rtept lat="21.26358" lon="-157.80639"/>
+    <rtept lat="21.26374" lon="-157.80683"/>
+    <rtept lat="21.26386" lon="-157.8071"/>
+    <rtept lat="21.26391" lon="-157.80722"/>
+    <rtept lat="21.26391" lon="-157.80731"/>
+    <rtept lat="21.26388" lon="-157.8074"/>
+    <rtept lat="21.26365" lon="-157.80758"/>
+    <rtept lat="21.26344" lon="-157.80774"/>
+    <rtept lat="21.26332" lon="-157.80783"/>
+    <rtept lat="21.26322" lon="-157.80798"/>
+    <rtept lat="21.2631" lon="-157.80812"/>
+    <rtept lat="21.26295" lon="-157.80815"/>
+    <rtept lat="21.2628" lon="-157.80827"/>
+    <rtept lat="21.26271" lon="-157.80837"/>
+    <rtept lat="21.26254" lon="-157.80849"/>
+    <rtept lat="21.26238" lon="-157.80885"/>
+    <rtept lat="21.26238" lon="-157.80914"/>
+    <rtept lat="21.2624" lon="-157.80937"/>
+    <rtept lat="21.26243" lon="-157.80955"/>
+    <rtept lat="21.26246" lon="-157.80975"/>
+    <rtept lat="21.26242" lon="-157.80986"/>
+    <rtept lat="21.26229" lon="-157.81001"/>
+    <rtept lat="21.26222" lon="-157.81016"/>
+    <rtept lat="21.26218" lon="-157.81033"/>
+    <rtept lat="21.2621" lon="-157.81043"/>
+    <rtept lat="21.26198" lon="-157.81046"/>
+    <rtept lat="21.26187" lon="-157.81051"/>
+    <rtept lat="21.26173" lon="-157.81053"/>
+    <rtept lat="21.26175" lon="-157.81066"/>
+    <rtept lat="21.26186" lon="-157.81069"/>
+    <rtept lat="21.26186" lon="-157.81085"/>
+    <rtept lat="21.26202" lon="-157.81071"/>
+    <rtept lat="21.26206" lon="-157.81076"/>
+    <rtept lat="21.26211" lon="-157.8109"/>
+    <rtept lat="21.2621" lon="-157.811"/>
+    <rtept lat="21.26205" lon="-157.81085"/>
+    <rtept lat="21.26201" lon="-157.81085"/>
+    <rtept lat="21.26191" lon="-157.81095"/>
+    <rtept lat="21.26176" lon="-157.81105"/>
+    <rtept lat="21.26169" lon="-157.81103"/>
+    <rtept lat="21.26166" lon="-157.81105"/>
+    <rtept lat="21.26172" lon="-157.81109"/>
+    <rtept lat="21.26164" lon="-157.81107"/>
+    <rtept lat="21.26168" lon="-157.81087"/>
+    <rtept lat="21.26158" lon="-157.81092"/>
+    <rtept lat="21.26152" lon="-157.81106"/>
+    <rtept lat="21.26143" lon="-157.8111"/>
+    <rtept lat="21.26137" lon="-157.81095"/>
+    <rtept lat="21.26114" lon="-157.811"/>
+    <rtept lat="21.26105" lon="-157.81096"/>
+    <rtept lat="21.26098" lon="-157.81069"/>
+    <rtept lat="21.26115" lon="-157.81042"/>
+    <rtept lat="21.26077" lon="-157.81089"/>
+    <rtept lat="21.26076" lon="-157.81098"/>
+    <rtept lat="21.26057" lon="-157.81115"/>
+    <rtept lat="21.26021" lon="-157.81132"/>
+    <rtept lat="21.25996" lon="-157.81132"/>
+    <rtept lat="21.25974" lon="-157.81169"/>
+    <rtept lat="21.25945" lon="-157.8113"/>
+    <rtept lat="21.25945" lon="-157.8113"/>
+    <rtept lat="21.25974" lon="-157.81169"/>
+    <rtept lat="21.25996" lon="-157.81132"/>
+    <rtept lat="21.26021" lon="-157.81132"/>
+    <rtept lat="21.26057" lon="-157.81115"/>
+    <rtept lat="21.26076" lon="-157.81098"/>
+    <rtept lat="21.26077" lon="-157.81089"/>
+    <rtept lat="21.26115" lon="-157.81042"/>
+    <rtept lat="21.26098" lon="-157.81069"/>
+    <rtept lat="21.26105" lon="-157.81096"/>
+    <rtept lat="21.26114" lon="-157.811"/>
+    <rtept lat="21.26137" lon="-157.81095"/>
+    <rtept lat="21.26143" lon="-157.8111"/>
+    <rtept lat="21.26152" lon="-157.81106"/>
+    <rtept lat="21.26158" lon="-157.81092"/>
+    <rtept lat="21.26168" lon="-157.81087"/>
+    <rtept lat="21.26164" lon="-157.81107"/>
+    <rtept lat="21.26172" lon="-157.81109"/>
+    <rtept lat="21.26166" lon="-157.81105"/>
+    <rtept lat="21.26169" lon="-157.81103"/>
+    <rtept lat="21.26176" lon="-157.81105"/>
+    <rtept lat="21.26191" lon="-157.81095"/>
+    <rtept lat="21.26201" lon="-157.81085"/>
+    <rtept lat="21.26205" lon="-157.81085"/>
+    <rtept lat="21.2621" lon="-157.811"/>
+    <rtept lat="21.26211" lon="-157.8109"/>
+    <rtept lat="21.26206" lon="-157.81076"/>
+    <rtept lat="21.26202" lon="-157.81071"/>
+    <rtept lat="21.26186" lon="-157.81085"/>
+    <rtept lat="21.26186" lon="-157.81069"/>
+    <rtept lat="21.26175" lon="-157.81066"/>
+    <rtept lat="21.26173" lon="-157.81053"/>
+    <rtept lat="21.26187" lon="-157.81051"/>
+    <rtept lat="21.26198" lon="-157.81046"/>
+    <rtept lat="21.2621" lon="-157.81043"/>
+    <rtept lat="21.26218" lon="-157.81033"/>
+    <rtept lat="21.26222" lon="-157.81016"/>
+    <rtept lat="21.26229" lon="-157.81001"/>
+    <rtept lat="21.26242" lon="-157.80986"/>
+    <rtept lat="21.26246" lon="-157.80975"/>
+    <rtept lat="21.26243" lon="-157.80955"/>
+    <rtept lat="21.2624" lon="-157.80937"/>
+    <rtept lat="21.26238" lon="-157.80914"/>
+    <rtept lat="21.26238" lon="-157.80885"/>
+    <rtept lat="21.26254" lon="-157.80849"/>
+    <rtept lat="21.26271" lon="-157.80837"/>
+    <rtept lat="21.2628" lon="-157.80827"/>
+    <rtept lat="21.26295" lon="-157.80815"/>
+    <rtept lat="21.2631" lon="-157.80812"/>
+    <rtept lat="21.26322" lon="-157.80798"/>
+    <rtept lat="21.26332" lon="-157.80783"/>
+    <rtept lat="21.26344" lon="-157.80774"/>
+    <rtept lat="21.26365" lon="-157.80758"/>
+    <rtept lat="21.26388" lon="-157.8074"/>
+    <rtept lat="21.26391" lon="-157.80731"/>
+    <rtept lat="21.26391" lon="-157.80722"/>
+    <rtept lat="21.26386" lon="-157.8071"/>
+    <rtept lat="21.26374" lon="-157.80683"/>
+    <rtept lat="21.26358" lon="-157.80639"/>
+    <rtept lat="21.26351" lon="-157.80605"/>
+    <rtept lat="21.26344" lon="-157.80589"/>
+    <rtept lat="21.26343" lon="-157.80575"/>
+    <rtept lat="21.26346" lon="-157.80555"/>
+    <rtept lat="21.26345" lon="-157.80542"/>
+    <rtept lat="21.26344" lon="-157.80519"/>
+  </rte>
+</gpx>
