@@ -65,7 +65,12 @@ a:hover { color: var(--orange); }
   font-weight: 700;
   font-size: 1.25rem;
 }
-.logo-img { height: 40px; width: auto; }
+.logo-img {
+  height: 48px;
+  width: 48px;
+  object-fit: contain;
+  border-radius: 4px;
+}
 .logo-text { color: #fff; }
 .main-nav { display: flex; gap: 1.25rem; }
 .main-nav a { color: #e8f0ea; font-weight: 500; }
@@ -215,4 +220,5 @@ a:hover { color: var(--orange); }
   .post-grid { grid-template-columns: 1fr; }
   .site-banner { height: 120px; }
   .site-banner .banner-logo { height: 60px; }
+  .logo-img { height: 40px; width: 40px; }
 }
