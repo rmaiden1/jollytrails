@@ -4,40 +4,54 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hydration Systems — Jolly Trails</title>
-  <link rel="icon" href="../images/favicon.jpg">
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
+  <div class="site-banner">
+    <img src="../images/Admin/footlogo 595x298.jpg" alt="Jolly Trails" class="banner-logo">
+  </div>
+
   <header class="site-header">
-    <div class="header-inner">
-      <a href="../index.html" class="logo"><img src="../images/logo.png" alt="Jolly Trails"><span class="wordmark">Jolly Trails</span></a>
+    <div class="container header-inner">
+      <a href="../index.html" class="logo">
+        <img src="../images/footlogo.png" alt="Jolly Trails" class="logo-img">
+        <span class="logo-text">Jolly Trails</span>
+      </a>
       <button class="nav-toggle" aria-label="Menu">☰</button>
-      <nav><ul>
-        <li><a href="../index.html">Home</a></li>
-        <li><a href="../hikes/index.html">Hikes</a></li>
-        <li><a href="../gear/index.html" class="active">Gear</a></li>
-        <li><a href="../knowledge/index.html">Knowledge</a></li>
-      </ul></nav>
+      <nav class="main-nav">
+        <a href="../index.html">Home</a>
+        <a href="../hikes/index.html">Hikes</a>
+        <a href="../gear/index.html">Gear</a>
+        <a href="../knowledge/index.html">Knowledge</a>
+      </nav>
     </div>
   </header>
-  <main>
-    <a class="back-link" href="../gear/index.html">← Gear</a>
-    <header class="article-header"><h1>Hydration Systems</h1></header>
-    <article class="article-body">
-<img class="featured" src="../images/gear/hydration-systems/sawyer/sawyer1.jpg" alt="hydration">
-<p>Water filters, treatment, and bottles for the trail.</p>
+  <main class="container">
+    <article>
+      <header class="post-header">
+        <h1>Hydration Systems</h1>
+        <p class="post-meta">Gear · Hydration</p>
+      </header>
+      <div class="post-content">
+        <p>Overview of hydration systems for the trail: bottles, bladders, and filters. Each has trade-offs in weight, convenience, and reliability.</p>
+        <div class="step-gallery">
+          <figure>
+            <img src="../images/gear/hydration/systems/bottles.jpg" alt="Bottles">
+            <figcaption>Bottles</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/gear/hydration/systems/bladder.jpg" alt="Bladder">
+            <figcaption>Bladder system</figcaption>
+          </figure>
+        </div>
+        <p>Choose based on how you prefer to drink on the move and how much capacity you need for the longest stretch between water sources.</p>
+      </div>
     </article>
   </main>
   <footer class="site-footer">
-    <img class="footer-logo" src="../images/logo-wide.png" alt="Jolly Trails">
-    <div class="footer-nav">
-      <a href="../index.html">Home</a>
-      <a href="../hikes/index.html">Hikes</a>
-      <a href="../gear/index.html">Gear</a>
-      <a href="../knowledge/index.html">Knowledge</a>
-      <a href="../privacy.html">Privacy</a>
+    <div class="container">
+      <p>&copy; Jolly Trails. <a href="../privacy.html">Privacy</a></p>
     </div>
-    <p>Static site from jollytrails.com · Content © Richard Maiden / Jolly Trails</p>
   </footer>
   <script src="../js/main.js"></script>
 </body>
